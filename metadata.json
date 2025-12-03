@@ -1,0 +1,5 @@
+{
+  "name": "Bibliographia",
+  "description": "Um explorador literário minimalista que gera bibliografias curadas e perfis de autores usando IA.",
+  "requestFramePermissions": []
+}
